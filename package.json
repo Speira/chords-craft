@@ -35,7 +35,7 @@
     "@eslint/js": "^10.0.1",
     "@next/eslint-plugin-next": "^16.4.6",
     "@types/node": "^24.19.4",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "@vitest/eslint-plugin": "^1.6.28",
     "effect": "^3.19.12",
     "eslint": "^10.11.0",
